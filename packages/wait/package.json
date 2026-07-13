@@ -1,0 +1,41 @@
+{
+  "name": "@fixfatalflaw/wait",
+  "version": "1.0.0",
+  "description": "Promise-based setTimeout: await wait(ms)",
+  "license": "MIT",
+  "author": "Edgar Abgaryan",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/fixfatalflaw/fixfatalflaw.git",
+    "directory": "packages/wait"
+  },
+  "homepage": "https://github.com/fixfatalflaw/fixfatalflaw/tree/main/packages/wait#readme",
+  "bugs": "https://github.com/fixfatalflaw/fixfatalflaw/issues",
+  "keywords": ["wait", "sleep", "delay", "timeout", "promise"],
+  "type": "module",
+  "sideEffects": false,
+  "files": ["dist"],
+  "main": "./dist/index.cjs",
+  "module": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "import": {
+        "types": "./dist/index.d.ts",
+        "default": "./dist/index.js"
+      },
+      "require": {
+        "types": "./dist/index.d.cts",
+        "default": "./dist/index.cjs"
+      }
+    },
+    "./package.json": "./package.json"
+  },
+  "publishConfig": {
+    "access": "public"
+  },
+  "scripts": {
+    "build": "tsdown",
+    "typecheck": "tsc --noEmit"
+  }
+}

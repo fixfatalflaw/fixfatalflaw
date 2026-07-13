@@ -1,0 +1,46 @@
+{
+  "name": "@fixfatalflaw/create-batch-fetcher",
+  "version": "1.0.0",
+  "description": "Batch multiple single-key requests into one fetch call within a configurable time window",
+  "license": "MIT",
+  "author": "Edgar Abgaryan",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/fixfatalflaw/fixfatalflaw.git",
+    "directory": "packages/create-batch-fetcher"
+  },
+  "homepage": "https://github.com/fixfatalflaw/fixfatalflaw/tree/main/packages/create-batch-fetcher#readme",
+  "bugs": "https://github.com/fixfatalflaw/fixfatalflaw/issues",
+  "keywords": ["batch", "batching", "fetcher", "dataloader", "debounce", "dedupe"],
+  "type": "module",
+  "sideEffects": false,
+  "files": ["dist"],
+  "main": "./dist/index.cjs",
+  "module": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "import": {
+        "types": "./dist/index.d.ts",
+        "default": "./dist/index.js"
+      },
+      "require": {
+        "types": "./dist/index.d.cts",
+        "default": "./dist/index.cjs"
+      }
+    },
+    "./package.json": "./package.json"
+  },
+  "publishConfig": {
+    "access": "public"
+  },
+  "dependencies": {
+    "@fixfatalflaw/wait": "workspace:^"
+  },
+  "scripts": {
+    "build": "tsdown",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "typecheck": "tsc --noEmit"
+  }
+}
